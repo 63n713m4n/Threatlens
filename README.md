@@ -2,7 +2,6 @@
 
 ThreatLens is a lightweight threat-hunting and IOC-matching CLI written in Python. It scans structured JSONL web or authentication logs and highlights suspicious activity such as brute-force attempts, SQL injection probes, path traversal, reconnaissance, scanning tool signatures, and matches against an IOC watchlist.
 
-This project is designed to be portfolio-friendly for a cybersecurity student:
 
 - It demonstrates detection engineering and log analysis.
 - It is easy to run locally with no external dependencies.
