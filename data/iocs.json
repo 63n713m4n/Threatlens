@@ -1,0 +1,17 @@
+{
+  "ips": [
+    "185.220.101.0/24",
+    "203.0.113.50"
+  ],
+  "domains": [
+    "malicious-example.net"
+  ],
+  "paths": [
+    "/wp-admin",
+    "/.git/config"
+  ],
+  "user_agents": [
+    "sqlmap",
+    "nikto"
+  ]
+}
